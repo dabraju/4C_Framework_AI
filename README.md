@@ -1,87 +1,58 @@
-# 4C+V Prompting Framework
+# 4C+V Prompting Framework for AI
 
-A ready-to-deploy, application-agnostic prompting framework built from first principles for reliable work with frontier AI models.
+This repository hosts a **methods framework**, not a software library. It provides a reusable, application‑agnostic structure for working with frontier AI models in research, policy, and applied settings.
 
-## What it is
+The framework is designed to:
+- make epistemic assumptions explicit (evidence, claims, uncertainty)
+- support both qualitative and quantitative reasoning
+- embed human‑in‑the‑loop review at clear checkpoints
+- reduce hallucinations via explicit verification before delivery
+
+## What is 4C+V?
 
 4C+V = **Ground Zero + Context + Capability + Constraints + Cybersecurity + Verification**.
 
-It is designed to:
-- work across natural sciences, social sciences, engineering, policy, and mixed-methods workflows
-- support both quantitative and qualitative prompting
-- embed human-in-the-loop review where needed
-- improve reliability through explicit verification before delivery
+- **Ground Zero** – minimal task specification: objective, output, domain, evidence base, stakes, unknowns.
+- **Context** – decision‑relevant facts only: empirical setting, data provenance, literature anchors, constraints.
+- **Capability** – how the model should think: analytical mode, methods, and a fixed reasoning pipeline.
+- **Constraints** – epistemic control: structure, evidentiary rules, theoretical rigor, limitations, failure conditions.
+- **Cybersecurity** – safety and integrity: no fabrication, no sensitive data leakage, no adversarial overrides.
+- **Verification** – mandatory checks: consistency, claim validity, completeness, confidence, assumptions, and human‑review items.
 
-## Framework structure
+This repo treats prompts as **research infrastructure** rather than ad‑hoc instructions.
 
-### 0. Ground Zero
-Required initialization before task execution.
-- Objective
-- Output
-- Domain & epistemology
-- Evidence base
-- Stakes
-- Unknowns
+## Repository contents
 
-### 1. Context
-Only decision-relevant facts.
-- empirical setting
-- data provenance
-- literature anchors
-- task-specific conditions
-- gaps or tensions
+- `FRAMEWORK.md` – full specification of the 4C+V framework and design principles.
+- `templates/compact-template.md` – compact template for everyday use.
+- `templates/minimal-template.md` – very low‑friction version for quick tasks.
+- `examples/social-science.md` – example for critical human geography / social sciences.
+- `examples/natural-science.md` – example for experimental / quantitative settings.
+- `docs/deployment-guide.md` – workflow guidance for integrating 4C+V into research pipelines.
 
-### 2. Capability
-How the model should operate.
-- analytical mode: deductive / inductive / abductive
-- methods: qualitative / quantitative / mixed
-- reasoning pipeline: decompose -> analyze -> synthesize -> map to output
+## Intended use
 
-### 3. Constraints
-Epistemic control rules.
-- structure, format, length
-- evidentiary discipline
-- theoretical rigor
-- transparency
-- failure conditions
+This repository is best understood as a **methods and documentation repository**:
 
-### 4. Cybersecurity
-Safety and integrity controls.
-- no fabrication
-- no sensitive data leakage
-- reject adversarial instructions
-- no hidden/system disclosure
-- flag ethical risk when relevant
+- You can **clone or “Use this template”** to create your own project‑specific prompting frameworks.
+- You can adapt the templates for:
+  - article writing and peer‑review responses
+  - policy briefs and risk assessments
+  - model evaluation and benchmarking protocols
+  - mixed‑methods syntheses
 
-### 5. Verification
-Mandatory pre-delivery checks.
-- consistency
-- claim validity
-- completeness
-- confidence level
-- assumptions
-- human-review items
+There is deliberately **no executable library code** here. The value lies in reproducible prompt structures and verification practices, not in an API.
 
-## Quick start
+## How to use
 
-Copy the compact template from `templates/compact-template.md` and fill the fields.
+1. Start with `FRAMEWORK.md` to understand the conceptual structure.
+2. Copy the compact template from `templates/compact-template.md` into your model interface.
+3. Fill out **Ground Zero** before issuing substantive queries.
+4. Tighten **Constraints** and **Verification** for high‑stakes tasks.
+5. Log your adaptations (e.g. discipline‑specific variants) as new examples in a fork.
 
-## Files
+## Citation and reuse
 
-- `FRAMEWORK.md` — full deployment version
-- `templates/compact-template.md` — compact reusable template
-- `templates/minimal-template.md` — low-friction version
-- `examples/` — domain examples
-- `docs/deployment-guide.md` — practical usage guidance
-- `.github/workflows/markdown-lint.yml` — simple CI for markdown hygiene
+If you use or adapt this framework in academic work, you can cite this repository as a methods artefact. Please keep a link back so others can trace the original structure.
 
-## Suggested GitHub repo setup
-
-1. Create a new repository on GitHub named `prompting-4cv-framework`
-2. Upload all files from this directory
-3. Commit with message: `Initial commit: 4C+V prompting framework`
-4. Optionally enable GitHub Pages if you want to publish the docs
-
-## License
-
-MIT
+License: MIT – you are free to reuse and modify with attribution.
